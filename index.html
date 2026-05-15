@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PM2.5 Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+
+  <script
+    src="https://unpkg.com/leaflet/dist/leaflet.js">
+  </script>
+</head>
+
+<body>
+
+  <!-- MENU -->
+  <nav class="navbar">
+
+    <h1>🌍 ระบบติดตามค่าฝุ่น PM2.5 ประเทศไทย</h1>
+
+    <ul>
+      <li><a href="index.html">หน้าแรก</a></li>
+      <li><a href="map.html">แผนที่</a></li>
+      <li><a href="chart.html">กราฟ</a></li>
+      <li><a href="table.html">ข้อมูลจังหวัด</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="overlay">
+
+      <h2>ระบบติดตามคุณภาพอากาศ PM2.5</h2>
+
+      <p>
+        ตรวจสอบค่าฝุ่นละอองในประเทศไทยแบบ Dashboard
+      </p>
+
+      <a href="map.html" class="btn">
+        ดูแผนที่
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard">
+
+    <div class="card">
+      <h3>ค่าเฉลี่ย</h3>
+      <h2 id="avgVal">0</h2>
+      <span id="avgBadge"></span>
+    </div>
+
+    <div class="card">
+      <h3>ค่าสูงสุด</h3>
+      <h2 id="maxVal">0</h2>
+      <p id="maxProv"></p>
+    </div>
+
+    <div class="card">
+      <h3>ค่าต่ำสุด</h3>
+      <h2 id="minVal">0</h2>
+      <p id="minProv"></p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      PM2.5 Dashboard Thailand © 2026
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+ส่งแล้ว
+เขียนข้อความ
+เขียนถึง Pariwat Intaring
+<section class="page">
+
+  <h2>💨 ระดับคุณภาพอากาศ</h2>
+
+  <div class="chart-box">
+
+    <h3>AQI Progress</h3>
+
+    <div class="aqi-bar">
+      <div class="aqi-fill"></div>
+    </div>
+
+    <p style="margin-top:15px;">
+      คุณภาพอากาศวันนี้อยู่ในระดับ
+      ปานกลางถึงอันตราย
+    </p>
+
+  </div>
+
+</section>
+
+<div class="float-icon">
+  🌍
+</div>
